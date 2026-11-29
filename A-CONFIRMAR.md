@@ -4,7 +4,7 @@ En la web, todo lo que está con línea punteada es un dato de referencia. Esta 
 
 | Dónde | Dato de referencia | A confirmar |
 | --- | --- | --- |
-| Portada y preguntas | Encargos con 48 h de anticipación (eventos, 1 semana) | Anticipación real |
+| Portada, preguntas y formulario | Encargos con 48 h de anticipación (eventos, 1 semana). El formulario no deja elegir fechas antes de eso (`DIAS_ANTICIPACION` en `script.js`) | Anticipación real |
 | Productos | Torta Brownie (10 a 12 porciones) $45.000, publicado en septiembre | Si el precio sigue vigente |
 | Productos | Tartas y pies "desde $18.000" (inventado) | Precio real o "a consultar" |
 | Productos | Box de regalo $38.000 (era el del Día de la Madre) | Si hay box todo el año y a qué precio |

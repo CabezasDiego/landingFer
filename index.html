@@ -43,7 +43,7 @@
         <h1>Tortas caseras para tus momentos lindos</h1>
         <p class="lead">Creaciones dulces, y algo más, con ingredientes cuidadosamente seleccionados. Chajá, Toffee, key lime pie, budines, desayunos y eventos únicos.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" data-wa="Hola Fer! Vi tu página y quiero hacer un pedido." href="#">Pedir por WhatsApp</a>
+          <button type="button" class="btn btn-primary" data-pedido="">Hacer un pedido</button>
           <a class="btn btn-ghost" href="#productos">Ver productos</a>
         </div>
         <p class="hero-note">Retiro en Villa Urquiza · Encargos con <span class="ref" title="A confirmar con Fer">48 h de anticipación</span></p>
@@ -69,7 +69,7 @@
             <h3>Tortas</h3>
             <p>Chajá, Torta Brownie, Matilda 100% chocolate, torta vasca y Toffee con dulce de leche y choco semi amargo.</p>
             <p class="price ref" title="Precio publicado en septiembre: confirmar si sigue vigente">Torta Brownie (10 a 12 porciones): $45.000</p>
-            <a class="link-wa" data-wa="Hola Fer! Quiero encargar una torta para el día ___, para ___ personas." href="#">Consultar torta →</a>
+            <button type="button" class="link-wa" data-pedido="Torta">Pedir una torta →</button>
           </div>
         </article>
         <article class="card">
@@ -78,7 +78,7 @@
             <h3>Tartas y pies</h3>
             <p>Key lime pie con frutos rojos, lemon pie y tartas de frutas de estación.</p>
             <p class="price ref" title="Precio de referencia, a confirmar">Desde $18.000</p>
-            <a class="link-wa" data-wa="Hola Fer! Quiero consultar por tartas." href="#">Consultar tarta →</a>
+            <button type="button" class="link-wa" data-pedido="Tarta">Pedir una tarta →</button>
           </div>
         </article>
         <article class="card">
@@ -87,7 +87,7 @@
             <h3>Budines, brownies y box</h3>
             <p>Brownie con frutos rojos, budín de naranja súper húmedo, pound cake y box para regalar.</p>
             <p class="price ref" title="Precio del box del Día de la Madre: confirmar precio actual">Box de regalo: $38.000</p>
-            <a class="link-wa" data-wa="Hola Fer! Quiero consultar por budines, brownies o un box para regalar." href="#">Consultar →</a>
+            <button type="button" class="link-wa" data-pedido="Box de regalo">Pedir →</button>
           </div>
         </article>
         <article class="card">
@@ -96,7 +96,7 @@
             <h3>Eventos</h3>
             <p>Tortas para civiles (tres cortes, dulce de leche, ganache y frutos rojos), cumpleaños y celebraciones. Un chajá rinde de 15 a 18 porciones.</p>
             <p class="price ref" title="A confirmar con Fer">A cotizar</p>
-            <a class="link-wa" data-wa="Hola Fer! Quiero cotizar para un evento el día ___, para ___ personas." href="#">Cotizar evento →</a>
+            <button type="button" class="link-wa" data-pedido="Torta para evento">Cotizar evento →</button>
           </div>
         </article>
       </div>
@@ -107,16 +107,17 @@
       <div class="section-head">
         <p class="eyebrow">Galería</p>
         <h2>Algunas de mis creaciones</h2>
+        <p class="sub">Tocá una foto para pedir esa.</p>
       </div>
       <div class="gallery">
-        <img src="ig/post04.jpg" alt="Tarta Toffee" loading="lazy">
-        <img src="ig/post12.jpg" alt="Torta Matilda de chocolate" loading="lazy">
-        <img src="ig/post06.jpg" alt="Box del Día de la Madre" loading="lazy">
-        <img src="ig/post08.jpg" alt="Torta brownie con frutos rojos" loading="lazy">
-        <img src="ig/post09.jpg" alt="Torta con crema y pétalos" loading="lazy">
-        <img src="ig/post01.jpg" alt="Torta con frutas y crema" loading="lazy">
-        <img src="ig/post03.jpg" alt="Torta chajá" loading="lazy">
-        <img src="ig/post10.jpg" alt="Key lime pie" loading="lazy">
+        <button type="button" class="tile" data-pedido="Tarta Toffee"><img src="ig/post04.jpg" alt="Tarta Toffee" loading="lazy"><span>Pedir tarta toffee →</span></button>
+        <button type="button" class="tile" data-pedido="Torta Matilda"><img src="ig/post12.jpg" alt="Torta Matilda de chocolate" loading="lazy"><span>Pedir torta matilda →</span></button>
+        <button type="button" class="tile" data-pedido="Box de regalo"><img src="ig/post06.jpg" alt="Box del Día de la Madre" loading="lazy"><span>Pedir box de regalo →</span></button>
+        <button type="button" class="tile" data-pedido="Torta Brownie"><img src="ig/post08.jpg" alt="Torta brownie con frutos rojos" loading="lazy"><span>Pedir torta brownie →</span></button>
+        <button type="button" class="tile" data-pedido="Torta con crema y pétalos"><img src="ig/post09.jpg" alt="Torta con crema y pétalos" loading="lazy"><span>Pedir torta con crema y pétalos →</span></button>
+        <button type="button" class="tile" data-pedido="Torta con frutas y crema"><img src="ig/post01.jpg" alt="Torta con frutas y crema" loading="lazy"><span>Pedir torta con frutas y crema →</span></button>
+        <button type="button" class="tile" data-pedido="Torta chajá"><img src="ig/post03.jpg" alt="Torta chajá" loading="lazy"><span>Pedir torta chajá →</span></button>
+        <button type="button" class="tile" data-pedido="Key lime pie"><img src="ig/post10.jpg" alt="Key lime pie" loading="lazy"><span>Pedir Key lime pie →</span></button>
       </div>
       <p class="center"><a class="btn btn-ghost" href="https://www.instagram.com/tortastartasymasbyfer/" target="_blank" rel="noopener">Ver más en Instagram</a></p>
     </section>
@@ -204,7 +205,7 @@
     <section class="cta">
       <h2>¿Tenés algo para festejar?</h2>
       <p>Escribime y armamos juntas tu pedido.</p>
-      <a class="btn btn-light" data-wa="Hola Fer! Vi tu página y quiero hacer un pedido." href="#">Pedir por WhatsApp</a>
+      <button type="button" class="btn btn-light" data-pedido="">Hacer un pedido</button>
     </section>
   </main>
 
@@ -221,6 +222,59 @@
   <a class="wa-float" data-wa="Hola Fer! Vi tu página y quiero hacer un pedido." href="#" aria-label="Escribir por WhatsApp">
     <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
   </a>
+
+  <!-- VENTANA DE PEDIDO -->
+  <dialog class="modal" id="pedido" aria-labelledby="pedido-titulo">
+    <form id="pedidoForm" novalidate>
+      <button type="button" class="modal-close" data-cerrar aria-label="Cerrar">×</button>
+      <p class="eyebrow">Tu pedido</p>
+      <h2 id="pedido-titulo">Contame qué necesitás</h2>
+      <p class="modal-sub">Se abre WhatsApp con el pedido armado. Lo revisás y lo mandás vos.</p>
+
+      <label class="field">
+        <span>¿Qué querés pedir?</span>
+        <input name="producto" list="productos" required placeholder="Ej: Torta chajá">
+        <datalist id="productos">
+          <option value="Torta chajá"><option value="Torta Brownie"><option value="Torta Matilda">
+          <option value="Torta vasca"><option value="Tarta Toffee"><option value="Key lime pie">
+          <option value="Lemon pie"><option value="Budín de naranja"><option value="Box de regalo">
+          <option value="Torta para evento">
+        </datalist>
+        <small>Podés cambiarlo o escribir otra cosa.</small>
+      </label>
+
+      <div class="field-row">
+        <label class="field">
+          <span>¿Para qué fecha?</span>
+          <input type="date" name="fecha" required>
+          <small class="ref" title="Anticipación a confirmar con Fer">Con al menos 48 h</small>
+        </label>
+        <label class="field">
+          <span>¿Para cuántas personas?</span>
+          <input type="number" name="personas" min="1" max="300" inputmode="numeric" placeholder="Ej: 12">
+        </label>
+      </div>
+
+      <label class="field">
+        <span>Sabor, decoración o detalles</span>
+        <textarea name="detalles" rows="3" placeholder="Ej: que diga Feliz cumple Sofi, sin nueces..."></textarea>
+      </label>
+
+      <fieldset class="field">
+        <legend>Entrega</legend>
+        <label class="radio"><input type="radio" name="entrega" value="Retiro en Villa Urquiza" checked> Retiro en Villa Urquiza</label>
+        <label class="radio"><input type="radio" name="entrega" value="Coordino un envío por mi cuenta"> Coordino un envío por mi cuenta</label>
+      </fieldset>
+
+      <label class="field">
+        <span>Tu nombre</span>
+        <input name="nombre" required autocomplete="given-name" placeholder="Ej: Laura">
+      </label>
+
+      <p class="form-error" id="formError" role="alert" hidden>Completá qué querés, la fecha y tu nombre.</p>
+      <button type="submit" class="btn btn-primary btn-block">Enviar pedido por WhatsApp</button>
+    </form>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
